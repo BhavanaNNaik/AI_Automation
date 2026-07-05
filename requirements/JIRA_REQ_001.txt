@@ -1,0 +1,4 @@
+Requirement:
+
+User before submitting to CN workflow, user should click on validate workflow button
+Add this step in the workflow to validate the workflow before submitting to CN workflow.
